@@ -1,0 +1,24 @@
+# Segredos e variáveis de ambiente 
+.env
+.env.*
+
+# Ambientes virtuais Python
+venv/
+.venv/
+env/
+
+# Ficheiros compilados e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de dados vetorial local (gerada automaticamente pelo src/vectorstore.py)
+chromadb_storage/
+
+# Configurações de IDE e Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Exceção: o modelo de configuração tem de ser versionado
+!.env.example

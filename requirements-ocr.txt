@@ -1,0 +1,4 @@
+# Só necessário se data/processed/pages.json não existir (OCR dos PDFs digitalizados).
+# Requer o Tesseract instalado no sistema com o pacote de idioma "por".
+pypdfium2>=4.0,<6
+pytesseract>=0.3.10,<1
