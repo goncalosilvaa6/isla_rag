@@ -1,0 +1,28 @@
+config;estrategia;modelo;limpeza;chunk_size;overlap;n_chunks;top_k;n_perguntas;hit_doc_%;hit_pag_%;recall_pag;mrr
+Fase 2 (baseline);denso;all-MiniLM-L6-v2;False;500;50;107;1;36;83.3;36.1;0.347;0.361
+Fase 2 (baseline);denso;all-MiniLM-L6-v2;False;500;50;107;3;36;97.2;63.9;0.625;0.491
+Fase 2 (baseline);denso;all-MiniLM-L6-v2;False;500;50;107;5;36;100.0;77.8;0.764;0.52
+só limpeza (embedding antigo) 500/50;denso;all-MiniLM-L6-v2;True;500;50;107;1;36;91.7;50.0;0.5;0.5
+só limpeza (embedding antigo) 500/50;denso;all-MiniLM-L6-v2;True;500;50;107;3;36;97.2;66.7;0.653;0.579
+só limpeza (embedding antigo) 500/50;denso;all-MiniLM-L6-v2;True;500;50;107;5;36;100.0;75.0;0.736;0.595
+multilingue + limpeza 500/50;denso;paraphrase-multilingual-MiniLM-L12-v2;True;500;50;107;1;36;94.4;52.8;0.528;0.528
+multilingue + limpeza 500/50;denso;paraphrase-multilingual-MiniLM-L12-v2;True;500;50;107;3;36;100.0;86.1;0.847;0.676
+multilingue + limpeza 500/50;denso;paraphrase-multilingual-MiniLM-L12-v2;True;500;50;107;5;36;100.0;91.7;0.903;0.688
+multilingue + limpeza 800/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;1;36;97.2;61.1;0.611;0.611
+multilingue + limpeza 800/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;3;36;100.0;80.6;0.792;0.69
+multilingue + limpeza 800/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;5;36;100.0;94.4;0.931;0.723
+multilingue + limpeza 1000/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;150;59;1;36;94.4;55.6;0.556;0.556
+multilingue + limpeza 1000/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;150;59;3;36;100.0;72.2;0.722;0.625
+multilingue + limpeza 1000/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;150;59;5;36;100.0;88.9;0.875;0.665
+multilingue + limpeza 1000/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;100;58;1;36;91.7;52.8;0.528;0.528
+multilingue + limpeza 1000/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;100;58;3;36;100.0;77.8;0.778;0.634
+multilingue + limpeza 1000/100;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1000;100;58;5;36;100.0;94.4;0.931;0.673
+multilingue + limpeza 1200/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1200;150;49;1;36;94.4;50.0;0.5;0.5
+multilingue + limpeza 1200/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1200;150;49;3;36;100.0;80.6;0.792;0.63
+multilingue + limpeza 1200/150;denso;paraphrase-multilingual-MiniLM-L12-v2;True;1200;150;49;5;36;100.0;91.7;0.903;0.655
+BM25 800/100;bm25;N/A;True;800;100;69;1;36;97.2;66.7;0.653;0.667
+BM25 800/100;bm25;N/A;True;800;100;69;3;36;100.0;86.1;0.847;0.736
+BM25 800/100;bm25;N/A;True;800;100;69;5;36;100.0;97.2;0.958;0.762
+híbrido (RRF) 800/100;hibrido;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;1;36;100.0;58.3;0.583;0.583
+híbrido (RRF) 800/100;hibrido;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;3;36;100.0;86.1;0.847;0.704
+híbrido (RRF) 800/100;hibrido;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;5;36;100.0;88.9;0.875;0.711

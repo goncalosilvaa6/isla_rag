@@ -1,0 +1,8 @@
+# versões testadas com Python 3.11 ou superior. os limites evitam versões principais mais recentes, que podem não ser compatíveis.
+pypdf>=3.17,<7
+sentence-transformers>=2.2.2,<7
+chromadb>=0.4.18,<2
+pandas>=2.0,<4
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+streamlit>=1.30,<2

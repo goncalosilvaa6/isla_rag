@@ -1,0 +1,15 @@
+config;modelo;limpeza;chunk_size;overlap;n_chunks;top_k;n_perguntas;hit_doc;hit_pag
+Fase 2 (baseline);all-MiniLM-L6-v2;False;500;50;107;3;9;9;6
+Fase 2 (baseline);all-MiniLM-L6-v2;False;500;50;107;5;9;9;8
+só limpeza (embedding antigo) 500/50;all-MiniLM-L6-v2;True;500;50;107;3;9;9;6
+só limpeza (embedding antigo) 500/50;all-MiniLM-L6-v2;True;500;50;107;5;9;9;8
+multilingue + limpeza 500/50;paraphrase-multilingual-MiniLM-L12-v2;True;500;50;107;3;9;9;9
+multilingue + limpeza 500/50;paraphrase-multilingual-MiniLM-L12-v2;True;500;50;107;5;9;9;9
+multilingue + limpeza 800/100;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;3;9;9;9
+multilingue + limpeza 800/100;paraphrase-multilingual-MiniLM-L12-v2;True;800;100;69;5;9;9;9
+multilingue + limpeza 1000/150;paraphrase-multilingual-MiniLM-L12-v2;True;1000;150;59;3;9;9;8
+multilingue + limpeza 1000/150;paraphrase-multilingual-MiniLM-L12-v2;True;1000;150;59;5;9;9;9
+multilingue + limpeza 1000/100;paraphrase-multilingual-MiniLM-L12-v2;True;1000;100;58;3;9;9;8
+multilingue + limpeza 1000/100;paraphrase-multilingual-MiniLM-L12-v2;True;1000;100;58;5;9;9;9
+multilingue + limpeza 1200/150;paraphrase-multilingual-MiniLM-L12-v2;True;1200;150;49;3;9;9;8
+multilingue + limpeza 1200/150;paraphrase-multilingual-MiniLM-L12-v2;True;1200;150;49;5;9;9;9

@@ -1,0 +1,3 @@
+config;modelo;limpeza;chunk_size;overlap;n_chunks;top_k;n_perguntas;hit_doc;hit_pag
+Fase 2 sem OCR;all-MiniLM-L6-v2;False;500;50;49;3;9;2;2
+Fase 2 sem OCR;all-MiniLM-L6-v2;False;500;50;49;5;9;2;2
